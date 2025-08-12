@@ -1,0 +1,261 @@
+/* Estilos Gerais do Corpo (opcional) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo do Cabeçalho */
+.header-kabum {
+    background-color: #f16522; /* Cor laranja Kabum! */
+    color: white;
+    padding: 10px 20px;
+}
+
+/* Conteúdo interno para centralizar itens */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Espaço entre os elementos */
+    max-width: 1200px; /* Largura máxima do conteúdo */
+    margin: 0 auto;
+    flex-wrap: wrap; /* Permite que os itens quebrem a linha em telas menores */
+    gap: 20px; /* Adiciona um espaço entre os itens */
+}
+
+/* Estilo do Logo */
+.logo img {
+    height: 40px; /* Altura da logo */
+    width: auto;
+    display: block;
+}
+
+/* --- Estilos da Barra de Pesquisa --- */
+.search-box {
+    display: flex;
+    flex-grow: 1; /* Permite que a barra de pesquisa ocupe o espaço disponível */
+    max-width: 500px; /* Largura máxima para a barra de pesquisa */
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    flex-grow: 1;
+    border-radius: 5px 0 0 5px; /* Bordas arredondadas apenas na esquerda */
+    font-size: 1rem;
+}
+
+.search-box button {
+    background-color: #333; /* Cor do botão de buscar */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0; /* Bordas arredondadas apenas na direita */
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+}
+
+.search-box button:hover {
+    background-color: #555;
+}
+
+/* Estilo do Menu de Navegação */
+.nav-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #ffd700;
+}
+
+/* Media Query para Responsividade */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column; /* Empilha os itens em telas menores */
+        gap: 15px;
+        align-items: flex-start; /* Alinha os itens à esquerda */
+    }
+
+    .search-box {
+        width: 100%; /* Ocupa a largura total */
+        max-width: none;
+    }
+}
+.carousel-container {
+    max-width: 800px; /* Ajuste a largura conforme sua necessidade */
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden; /* Isso esconde o que estiver fora do contêiner */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+} 
+.carousel-slide {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+.carousel-slide img {
+    width: 100%;
+    flex-shrink: 0; /* Impede que as imagens encolham */
+    display: block;
+}
+.prev-btn, .next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 24px;
+}
+.prev-btn {
+    left: 10px;
+}
+.next-btn {
+    right: 10px;
+}
+.promotions-section {
+    max-width: 1200px; /* Largura máxima da seção */
+    margin: 40px auto; /* Espaçamento superior e centralização */
+    text-align: center;
+  }
+  
+  .promotions-section h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; /* Espaço entre os cards */
+    padding: 0 20px;
+  }
+  
+  .product-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px); /* Efeito de elevação ao passar o mouse */
+  }
+  
+  .product-card img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 15px;
+  }
+  
+  .product-card h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .product-card .description {
+    font-size: 0.9em;
+    color: #666;
+    min-height: 40px; /* Garante que todos os cards tenham a mesma altura */
+    margin-bottom: 15px;
+  }
+  
+  .price-container {
+    margin-bottom: 10px;
+  }
+  
+  .original-price {
+    font-size: 0.9em;
+    color: #999;
+    text-decoration: line-through; /* Preço riscado */
+    margin-right: 10px;
+  }
+  
+  .sale-price {
+    font-size: 1.4em;
+    color: #e53935; /* Cor vermelha para o preço promocional */
+    font-weight: bold;
+  }
+  
+  .promotion-timer {
+    font-size: 0.85em;
+    color: #555;
+    background-color: #f1f1f1;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+  }
+  .categories-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    text-align: center;
+  }
+  
+  .categories-section h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .categories-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+  }
+  
+  .category-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none; /* Remove o sublinhado do link */
+    color: #333;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f16522;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .category-card img {
+    width: 80px; /* Tamanho dos ícones/imagens */
+    height: 80px;
+    object-fit: cover;
+    margin-bottom: 15px;
+  }
+  
+  .category-card h3 {
+    font-size: 1.2em;
+    font-weight: 600;
+    margin: 0;
+  }
